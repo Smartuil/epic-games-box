@@ -1,0 +1,20 @@
+# 敏感文件 - 不要提交
+tokens.json
+
+# 输出数据 - 包含个人信息
+output/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
